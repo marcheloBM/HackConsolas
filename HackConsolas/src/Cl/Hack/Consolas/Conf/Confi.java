@@ -14,13 +14,27 @@ public interface Confi {
     //Configuraciones para Update
     //Configuracion Nuevo Update
     static String repositorio = "https://github.com/marcheloBM/HackConsolas";
-    static String versionActual = "1.9";
+    static String versionActual = "2.0";
     
     
     //Configuracion de Directorio del Sistema
     static String SO = System.getProperty("os.name");
     static String userDir = System.getProperty("user.home");
     static String userProgra = System.getProperty("user.dir");
+    
+    //Configuracion de PS2
+    static String PS2APPS = "APPS";                     //Aplicaciones
+    static String PS2ART = "ART";                       //Caratular
+    static String PS2CD = "CD";                       //Juegos de PS2 en CD
+    static String PS2CFG = "CFG";                       //Configuracion de los juego
+    static String PS2CHT = "CHT";                       //trucos em .CHT
+    static String PS2DVD = "DVD";                       //Juegos en DVD
+    static String PS2LNG = "LNG";                       //lenguaje
+    static String PS2POPS = "POPS";                       //juegos de PS1
+    static String PS2THM = "THM";                       //Temas de OPL
+    static String PS2VMC = "VMC";                       //Tarjetas de Memoria
+    static String PS2MemoryCardsPS1BOOT = "MemoryCards/PS1/BOOT";       //Memoria Virtuales de PS1 BOOT (MMCE)
+    static String PS2MemoryCardsPS2BOOT = "MemoryCards/PS2/BOOT";       //Memoria Virtuales de PS2 BOOT (MMCE)
     
     //Configuracion de PS3
     static String PS3Update = "PS3/UPDATE";                 //Actualizaciones

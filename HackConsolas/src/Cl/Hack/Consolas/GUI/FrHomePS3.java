@@ -31,6 +31,7 @@ public class FrHomePS3 extends javax.swing.JFrame {
         jButton1.setEnabled(false);
         jButton2.setEnabled(false);
         jButton3.setEnabled(false);
+        jButton4.setEnabled(false);
         jtaMensaje.setEditable(false);
     }
 
@@ -90,6 +91,27 @@ public class FrHomePS3 extends javax.swing.JFrame {
         mensaje=mensaje+"\n"+urlUSB+"\\USB de PS4.jpg";
         return mensaje;
     }
+    public String crearArchivosPS2(){
+        String mensaje ="";
+        mensaje="Carpetas Creadas:";
+        mensaje=mensaje+"\n"+d.crearDirec(urlUSB,Confi.PS2APPS);
+        mensaje=mensaje+"\n"+d.crearDirec(urlUSB,Confi.PS2ART);
+        mensaje=mensaje+"\n"+d.crearDirec(urlUSB,Confi.PS2CD);
+        mensaje=mensaje+"\n"+d.crearDirec(urlUSB,Confi.PS2CFG);
+        mensaje=mensaje+"\n"+d.crearDirec(urlUSB,Confi.PS2CHT);
+        mensaje=mensaje+"\n"+d.crearDirec(urlUSB,Confi.PS2DVD);
+        mensaje=mensaje+"\n"+d.crearDirec(urlUSB,Confi.PS2LNG);
+        mensaje=mensaje+"\n"+d.crearDirec(urlUSB,Confi.PS2POPS);
+        mensaje=mensaje+"\n"+d.crearDirec(urlUSB,Confi.PS2THM);
+        mensaje=mensaje+"\n"+d.crearDirec(urlUSB,Confi.PS2VMC);
+        mensaje=mensaje+"\n"+d.crearDirec(urlUSB,Confi.PS2MemoryCardsPS1BOOT);
+        mensaje=mensaje+"\n"+d.crearDirec(urlUSB,Confi.PS2MemoryCardsPS2BOOT);
+                
+//        mensaje=mensaje+"\n"+crearRetroArchPSP("");
+//        d.CopiarArchivos(Confi.InfoImgPsp, urlUSB+"USB de PSP.jpg");
+//        mensaje=mensaje+"\n"+urlUSB+"\\USB de PSP.jpg";
+        return mensaje;
+    }
     public String crearArchivosPSP(){
         String mensaje ="";
         mensaje="Carpetas Creadas:";
@@ -106,7 +128,6 @@ public class FrHomePS3 extends javax.swing.JFrame {
         mensaje=mensaje+"\n"+urlUSB+"\\USB de PSP.jpg";
         return mensaje;
     }
-    
     public String crearRetroArch(String url2){
         String mensaje ="";
         mensaje=mensaje+"\n"+d.crearDirec(urlUSB,url2+Confi.RetroATARI2600);
@@ -170,6 +191,7 @@ public class FrHomePS3 extends javax.swing.JFrame {
         jtaMensaje = new javax.swing.JTextArea();
         jButton2 = new javax.swing.JButton();
         jButton3 = new javax.swing.JButton();
+        jButton4 = new javax.swing.JButton();
         txtUSB = new javax.swing.JLabel();
         jcbUSB = new javax.swing.JComboBox<>();
         jButton5 = new javax.swing.JButton();
@@ -205,6 +227,13 @@ public class FrHomePS3 extends javax.swing.JFrame {
             }
         });
 
+        jButton4.setText("Carpetas Para PS2");
+        jButton4.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jButton4ActionPerformed(evt);
+            }
+        });
+
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
         jPanel1.setLayout(jPanel1Layout);
         jPanel1Layout.setHorizontalGroup(
@@ -216,8 +245,9 @@ public class FrHomePS3 extends javax.swing.JFrame {
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addComponent(jButton1)
                     .addComponent(jButton2)
-                    .addComponent(jButton3))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 43, Short.MAX_VALUE)
+                    .addComponent(jButton3)
+                    .addComponent(jButton4))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 40, Short.MAX_VALUE)
                 .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 228, javax.swing.GroupLayout.PREFERRED_SIZE))
         );
         jPanel1Layout.setVerticalGroup(
@@ -231,6 +261,8 @@ public class FrHomePS3 extends javax.swing.JFrame {
                 .addComponent(jButton2)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addComponent(jButton3)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(jButton4)
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
             .addComponent(jScrollPane1, javax.swing.GroupLayout.DEFAULT_SIZE, 337, Short.MAX_VALUE)
         );
@@ -296,6 +328,7 @@ public class FrHomePS3 extends javax.swing.JFrame {
         jButton1.setEnabled(true);
         jButton2.setEnabled(true);
         jButton3.setEnabled(true);
+        jButton4.setEnabled(true);
     }//GEN-LAST:event_jButton5ActionPerformed
 
     private void jButton2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton2ActionPerformed
@@ -307,6 +340,11 @@ public class FrHomePS3 extends javax.swing.JFrame {
         // TODO add your handling code here:
         jtaMensaje.setText(crearArchivosPSP());
     }//GEN-LAST:event_jButton3ActionPerformed
+
+    private void jButton4ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton4ActionPerformed
+        // TODO add your handling code here:
+        jtaMensaje.setText(crearArchivosPS2());
+    }//GEN-LAST:event_jButton4ActionPerformed
 
     /**
      * @param args the command line arguments
@@ -347,6 +385,7 @@ public class FrHomePS3 extends javax.swing.JFrame {
     private javax.swing.JButton jButton1;
     private javax.swing.JButton jButton2;
     private javax.swing.JButton jButton3;
+    private javax.swing.JButton jButton4;
     private javax.swing.JButton jButton5;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JPanel jPanel1;
