@@ -12,16 +12,29 @@ package Cl.Hack.Consolas.Conf;
  */
 public interface Confi {
     //Configuraciones para Update
-    static String nameArchivo = "HackConsolas.zip";
-    static String CarpetaUpdate = "Update/";
-    static String Version = "1.2";
-    static String UrlVersion = "https://raw.githubusercontent.com/marchelo1989/HackConsolas/main/Archivos/Version.txt";
-    static String UrlDescarga = "https://raw.githubusercontent.com/marchelo1989/HackConsolas/main/Archivos/Descarga.txt";
+    //Configuracion Nuevo Update
+    static String repositorio = "https://github.com/marcheloBM/HackConsolas";
+    static String versionActual = "2.0";
+    
     
     //Configuracion de Directorio del Sistema
     static String SO = System.getProperty("os.name");
     static String userDir = System.getProperty("user.home");
     static String userProgra = System.getProperty("user.dir");
+    
+    //Configuracion de PS2
+    static String PS2APPS = "APPS";                     //Aplicaciones
+    static String PS2ART = "ART";                       //Caratular
+    static String PS2CD = "CD";                       //Juegos de PS2 en CD
+    static String PS2CFG = "CFG";                       //Configuracion de los juego
+    static String PS2CHT = "CHT";                       //trucos em .CHT
+    static String PS2DVD = "DVD";                       //Juegos en DVD
+    static String PS2LNG = "LNG";                       //lenguaje
+    static String PS2POPS = "POPS";                       //juegos de PS1
+    static String PS2THM = "THM";                       //Temas de OPL
+    static String PS2VMC = "VMC";                       //Tarjetas de Memoria
+    static String PS2MemoryCardsPS1BOOT = "MemoryCards/PS1/BOOT";       //Memoria Virtuales de PS1 BOOT (MMCE)
+    static String PS2MemoryCardsPS2BOOT = "MemoryCards/PS2/BOOT";       //Memoria Virtuales de PS2 BOOT (MMCE)
     
     //Configuracion de PS3
     static String PS3Update = "PS3/UPDATE";                 //Actualizaciones
@@ -92,6 +105,26 @@ public interface Confi {
     static String RetroSNKNeoGeoPocket = "ROMS/SNK - Neo Geo Pocket";
     static String RetroSNKNeoGeoPocketColor = "ROMS/SNK - Neo Geo Pocket Color";
     
+    //Configuracion de PSP
+    static String PSPISO= "ISO";                            //Juegos en ISO
+    static String PSPMusica = "MUSIC";                      //Musica
+    static String PSPImagene = "PICTURE";                   //Imagenes
+    static String PSPVideo = "VIDEO";                       //Video
+    
+    static String PSPUpdate = "PSP/GAME/UPDATE";            //Actualizaciones
+    static String PSPPartidasPS4 = "PSP/SAVEDATA";          //Partidas de PSP
+    static String PSPTemas = "PSP/THEME";                   //Temas
+    
+    static String PSPROMS = "PSP/roms";                     //Juegos Retro
+    static String RetroArcade = "PSP/roms/arcade";          //Juegos arcade
+    static String RetroGB = "PSP/roms/gb";                  //Juegos gb
+    static String RetroGBA = "PSP/roms/gba";                //Juegos gba
+    static String RetroMD = "PSP/roms/md";                  //Juegos 
+    static String RetroNES = "PSP/roms/nes";                  //Juegos 
+    static String RetroSMS = "PSP/roms/sms";                  //Juegos 
+    static String RetroSNES = "PSP/roms/snes";                  //Juegos 
+    
+    static String InfoImgPsp= ".//Hack/CarpetasUSBPSP.jpg";
     static String InfoImgPs3= ".//Hack/CarpetasUSBPS3.jpg";
     static String InfoImgPs4= ".//Hack/CarpetasUSBPS4.jpg";
         
